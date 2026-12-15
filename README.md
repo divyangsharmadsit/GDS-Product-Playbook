@@ -46,6 +46,7 @@ Templates are grouped around the main GDS delivery phases:
 
 The library also includes cross-cutting templates that are useful throughout delivery, such as risks, decisions, requirements, dependencies and benefits.
 
+<!--
 ## How templates are organised
 
 Templates are organised in three complementary ways:
@@ -55,6 +56,7 @@ Templates are organised in three complementary ways:
 - `domains/` provides domain-based space for future guidance by discipline, such as business analysis, service design, architecture, privacy and operations.
 
 Use `template-index.md` to find templates by phase, domain and purpose. Use `service-standard-mapping.md` to understand how templates may support evidence for Service Standard assessment.
+
 
 ## How to use the templates
 
@@ -72,7 +74,7 @@ These templates are starting points, not mandatory GDS formats.
 
 They are intended to help teams produce clear, consistent and useful delivery evidence. Teams should adapt the structure, language and level of detail to their service context, user needs, delivery phase, organisational governance and assessment requirements.
 
-The Service Manual and Service Standard should remain the primary sources of guidance.
+The Service Manual and Service Standard should remain the primary sources of guidance. -->
 
 ## Attribution and source material
 
